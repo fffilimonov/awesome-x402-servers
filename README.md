@@ -25,6 +25,7 @@ It allows seamless machine-native transactions:
 ## 📁 Community Servers
 
 * Proxy402 - Monetize any link in seconds. [Website](https://proxy402.com) [Github](https://github.com/Fewsats/proxy402)
+* Kirill x402 API Hub - 20 pay-per-call Base USDC APIs plus Streamable HTTP MCP (HTML-to-Markdown, SEO/security/DNS audits, prompt-injection scan, DEX analytics). [API Hub](https://kirill-x402-api-hub.srbrkirill.workers.dev) [MCP](https://kirill-x402-api-hub.srbrkirill.workers.dev/mcp) [Github](https://github.com/srbrkirill-arch/sitepulse-x402-mcp)
 
 ---
 

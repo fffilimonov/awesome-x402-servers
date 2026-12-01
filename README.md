@@ -25,6 +25,7 @@ It allows seamless machine-native transactions:
 ## 📁 Community Servers
 
 * Proxy402 - Monetize any link in seconds. [Website](https://proxy402.com) [Github](https://github.com/Fewsats/proxy402)
+* CipherHouse StockSpread & PoolGuard - 24/7 Base B20 (ERC-8056) tokenized-stock spread vs. Chainlink NAV & PoolGuard pre-trade slippage gate ($0.005 USDC/call on Base via x402 v2, no API keys) + MIT 10-line Node.js/Python agent scripts. [Website](https://cipherhouse-stocks.pages.dev/) [Discovery](https://cipherhouse-x402-api.pages.dev/.well-known/x402.json) [Github](https://github.com/cipherhouse-hq/stockspread-poolguard)
 
 ---
 

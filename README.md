@@ -25,6 +25,7 @@ It allows seamless machine-native transactions:
 ## 📁 Community Servers
 
 * Proxy402 - Monetize any link in seconds. [Website](https://proxy402.com) [Github](https://github.com/Fewsats/proxy402)
+* [Tomoe](https://x402.streetsmartnyc.cloud/v1/index) - Pay-per-call Solana due diligence: scored rug report for a mint, payee wallet screen and page-to-mint recon, each with an offline-verifiable ed25519 receipt; 402 in USDC on Solana. [x402scan](https://www.x402scan.com/server/8decdf59-5a78-46b9-b845-2e024ae044ea)
 
 ---
 

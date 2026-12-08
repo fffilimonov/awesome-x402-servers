@@ -24,6 +24,7 @@ It allows seamless machine-native transactions:
 
 ## 📁 Community Servers
 
+* OLEG Verification & Security Audit (`x402.fored.id`) - 30+ Base Mainnet USDC x402 security, DNS/TLS, HTTP headers, supply-chain & MCP audit APIs. [Manifest](https://x402.fored.id/.well-known/x402) [MCP](https://x402.fored.id/mcp) [Github](https://github.com/foredstudio/oleg-x402-tools)
 * Proxy402 - Monetize any link in seconds. [Website](https://proxy402.com) [Github](https://github.com/Fewsats/proxy402)
 
 ---

@@ -25,6 +25,8 @@ It allows seamless machine-native transactions:
 ## 📁 Community Servers
 
 * Proxy402 - Monetize any link in seconds. [Website](https://proxy402.com) [Github](https://github.com/Fewsats/proxy402)
+* money-agent-guard-api - Edge AI agent prompt firewall, SSRF guard & secret redactor ($0.005/call Base USDC x402). [Endpoint](https://money-agent-guard-api.cf-fc2.workers.dev) [GitHub](https://github.com/mheci/money-agent-guard-mcp)
+* money-doc-ops-api - Deterministic PII redactor, document diff & contract ops ($0.005/call Base USDC x402). [Endpoint](https://money-doc-ops-api.cf-fc2.workers.dev) [GitHub](https://github.com/mheci/money-doc-ops-mcp)
 
 ---
 

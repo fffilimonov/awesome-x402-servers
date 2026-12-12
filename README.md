@@ -28,7 +28,7 @@ It allows seamless machine-native transactions:
 
 ---
 
-* Docsmith Paid Document API - Pay-per-call document processing over HTTP 402 with USDC on Base. Text extraction from PDF/TXT/CSV/DOCX at $0.02 per document, messy CSV/TSV normalization with column statistics at $0.002 per row, invoice parsing into vendor/amount/date/currency at $0.01 per document. No API keys, no accounts. Free demo route `GET /v1/demo?text=` (5 requests per hour per IP). [Website](http://47.85.56.25:8649) [Github](https://github.com/oleenwang/docsmith)
+* Docsmith Paid Document API - Pay-per-call document processing over HTTP 402 with USDC on Base. Text extraction from PDF/TXT/CSV/DOCX at $0.02 per document, messy CSV/TSV normalization with column statistics at $0.002 per row, invoice parsing into vendor/amount/date/currency at $0.01 per document. No API keys, no accounts. Free demo route `GET /v1/demo?text=` (5 requests per hour per IP). [Website](https://47.85.56.25.sslip.io) [Github](https://github.com/oleenwang/docsmith)
 ## Dashboard
 
 * Base Mainnet Charts by programmer [Dune Analytics](https://dune.com/programmer/x402-base-mainnet)

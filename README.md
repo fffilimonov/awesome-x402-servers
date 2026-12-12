@@ -24,11 +24,11 @@ It allows seamless machine-native transactions:
 
 ## 📁 Community Servers
 
+* DocSmith x402 Document API - Pay-per-call document processing over x402 v2 on Base mainnet (USDC, `eip155:8453`): text extraction from PDF, DOCX, TXT, CSV, TSV, JSON or Markdown at $0.02 per document, CSV/TSV normalization at $0.02-$0.05 per table and invoice parsing at $0.01 per invoice; no account or API key. [Website](https://47.85.56.25.sslip.io) [Pricing](https://47.85.56.25.sslip.io/v1/pricing) [OpenAPI](https://47.85.56.25.sslip.io/openapi.json)
 * Proxy402 - Monetize any link in seconds. [Website](https://proxy402.com) [Github](https://github.com/Fewsats/proxy402)
 
 ---
 
-* DocSmith Paid Document API - pay-per-call document processing over x402 v2 on Base mainnet, USDC settling to `0x7D3142475b7f1E59908f44990267bA06aBEB7B8D`. `/v1/text/extract` extracts text from PDF, DOCX, TXT, CSV, TSV, JSON or Markdown at $0.02 per document; `/v1/table/normalize` turns messy CSV/TSV into clean rows with per-column statistics at $0.002 per row ($0.02 minimum per call); `/v1/invoice/parse` returns vendor, amount, date, currency and invoice number with confidence scores at $0.01 per document. No API keys, no signup, no subscription. Free demo route `GET /v1/demo` needs no parameters and returns a built-in sample invoice parse (5 requests per hour per IP); machine-readable price list at `/v1/pricing`. [Website](https://47.85.56.25.sslip.io) [Docs](https://oleenwang.github.io/docsmith/) [Github](https://github.com/oleenwang/docsmith)
 ## Dashboard
 
 * Base Mainnet Charts by programmer [Dune Analytics](https://dune.com/programmer/x402-base-mainnet)

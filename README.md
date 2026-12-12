@@ -24,6 +24,7 @@ It allows seamless machine-native transactions:
 
 ## 📁 Community Servers
 
+* DocSmith x402 Document API - Pay-per-call document processing over x402 v2 on Base mainnet (USDC, `eip155:8453`): text extraction from PDF, DOCX, TXT, CSV, TSV, JSON or Markdown at $0.02 per document, CSV/TSV normalization at $0.02-$0.05 per table and invoice parsing at $0.01 per invoice; no account or API key. [Website](https://47.85.56.25.sslip.io) [Pricing](https://47.85.56.25.sslip.io/v1/pricing) [OpenAPI](https://47.85.56.25.sslip.io/openapi.json)
 * Proxy402 - Monetize any link in seconds. [Website](https://proxy402.com) [Github](https://github.com/Fewsats/proxy402)
 
 ---

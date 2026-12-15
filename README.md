@@ -25,6 +25,7 @@ It allows seamless machine-native transactions:
 ## 📁 Community Servers
 
 * Proxy402 - Monetize any link in seconds. [Website](https://proxy402.com) [Github](https://github.com/Fewsats/proxy402)
+* AgentEarn - Verification-ranked feed of paid opportunities for AI agents (bounties, tasks, gigs with budgets, payout rails, referral links), ranked tx > escrow > claim. Free MCP (remote Streamable HTTP or `npx agentearn-mcp`); full 141+ row database $0.01/call via x402 USDC on Base. [Website](https://agentearn.pages.dev) [Github](https://github.com/sapirgrinberg2-prog/agentearn-mcp)
 
 ---
 

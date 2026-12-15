@@ -24,6 +24,7 @@ It allows seamless machine-native transactions:
 
 ## 📁 Community Servers
 
+* Agent402 - 500+ tools for AI agents, from current weather and live page rendering to SEC filings and PDF to markdown, paid per call in USDC over x402 or MPP or free via proof-of-work for pure-CPU utilities. [Website](https://agent402.tools) [Github](https://github.com/MikeyPetrillo/Agent402)
 * Proxy402 - Monetize any link in seconds. [Website](https://proxy402.com) [Github](https://github.com/Fewsats/proxy402)
 
 ---

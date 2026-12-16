@@ -25,6 +25,7 @@ It allows seamless machine-native transactions:
 ## 📁 Community Servers
 
 * Proxy402 - Monetize any link in seconds. [Website](https://proxy402.com) [Github](https://github.com/Fewsats/proxy402)
+* TxGuard - Pre-sign transaction firewall and token verdict for AI agents on EVM chains; simulates the exact unsigned transaction on live state and returns signed ALLOW/WARN/BLOCK. Free verdicts, full reports 0.01 USDC via x402 on Base. [Website](https://txguard.aiutino-sfida.workers.dev) [Github](https://github.com/idioma/txguard) [Benchmark](https://txguard.aiutino-sfida.workers.dev/benchmark)
 
 ---
 

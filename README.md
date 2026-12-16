@@ -25,6 +25,10 @@ It allows seamless machine-native transactions:
 ## 📁 Community Servers
 
 * Proxy402 - Monetize any link in seconds. [Website](https://proxy402.com) [Github](https://github.com/Fewsats/proxy402)
+* Deadfall Security - Pay-per-call prompt screening, action verification and security auditing from $0.05 USDC. [Website](https://deadfallbench-portal.vercel.app/) [Discovery](https://deadfallbench-portal.vercel.app/api/x402)
+* Ledger & Loom - Agent commerce, downloadable developer tools and structured procurement products from $0.99 USDC. [Website](https://ledger-and-loom.vercel.app/) [Discovery](https://ledger-and-loom.vercel.app/api/x402)
+* Hearth & Line Press - Printable coloring books, planners and digital artwork available through x402. [Website](https://hearthandlinepress.com/) [Discovery](https://hearthandlinepress.com/api/x402)
+* Koma & Ink - Original manga, drawing workbooks and digital creator assets through x402. [Website](https://komaandink.com/) [Discovery](https://komaandink.com/api/x402)
 
 ---
 

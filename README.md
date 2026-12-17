@@ -25,6 +25,7 @@ It allows seamless machine-native transactions:
 ## 📁 Community Servers
 
 * Proxy402 - Monetize any link in seconds. [Website](https://proxy402.com) [Github](https://github.com/Fewsats/proxy402)
+* SIMSUE x402 — phishing & on-chain risk data - Paid per-call risk endpoints on Base USDC: `/phish` ($0.005) live phishing/drainer verdicts, `/contract` ($0.01) contract risk facts. x402 v2 exact scheme settled by the Coinbase CDP facilitator; no API keys. [Website](https://simsue-x402.simsuelabs.workers.dev) [Discovery](https://simsue-x402.simsuelabs.workers.dev/.well-known/x402) [OpenAPI](https://simsue-x402.simsuelabs.workers.dev/openapi.json)
 
 ---
 

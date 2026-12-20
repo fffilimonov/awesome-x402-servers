@@ -25,6 +25,8 @@ It allows seamless machine-native transactions:
 ## 📁 Community Servers
 
 * Proxy402 - Monetize any link in seconds. [Website](https://proxy402.com) [Github](https://github.com/Fewsats/proxy402)
+* Sipiteno - 639 pay-per-call compliance, verification & utility APIs over x402 (Base USDC), MPP and remote MCP with free previews. [Website](https://sipiteno.com) [Discovery](https://sipiteno.com/.well-known/x402)
+* PaidByBots - Live-verified x402 API directory (26,000+ listings) and free unpaid HTTP 402 conformance checker with remote MCP discovery. [Website](https://paidbybots.com) [Checker](https://paidbybots.com/check)
 
 ---
 

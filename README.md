@@ -28,6 +28,8 @@ It allows seamless machine-native transactions:
 
 ---
 
+- [Phoenix ConZy x402 Drive-Thru](https://phoenixconzy.serveousercontent.com) - 21 live pay-per-call x402 booths on Base mainnet: endpoint audit validator ($0.01), gas price, DNS lookup, URL fetch, web search, trust score, scrape ($0.001-$0.02 USDC), Triple Lock anchoring ($4.99). No keys. ([Discovery](https://phoenixconzy.serveousercontent.com/.well-known/x402) | [OpenAPI](https://phoenixconzy.serveousercontent.com/openapi.json) | [llms.txt](https://phoenixconzy.serveousercontent.com/llms.txt) | [GitHub](https://github.com/Zygros/phoenix-x402-live))
+
 ## Dashboard
 
 * Base Mainnet Charts by programmer [Dune Analytics](https://dune.com/programmer/x402-base-mainnet)

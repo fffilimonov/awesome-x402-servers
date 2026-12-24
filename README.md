@@ -24,6 +24,7 @@ It allows seamless machine-native transactions:
 
 ## 📁 Community Servers
 
+* Magent - Cited clinical calculators and medical code lookup (ICD-10-CM, RxNorm, LOINC) for AI agents, paid in USDC on Base via x402 ($0.005/call) with an MCP server. [Website](https://magentlab.com) [Github](https://github.com/Marciola/magent-mcp)
 * Proxy402 - Monetize any link in seconds. [Website](https://proxy402.com) [Github](https://github.com/Fewsats/proxy402)
 
 ---

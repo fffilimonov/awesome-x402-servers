@@ -25,6 +25,7 @@ It allows seamless machine-native transactions:
 ## 📁 Community Servers
 
 * Proxy402 - Monetize any link in seconds. [Website](https://proxy402.com) [Github](https://github.com/Fewsats/proxy402)
+* RAEN Tool Worker - Hosted MCP server (streamable HTTP, free discovery tools) and x402 pay-per-call micro tools for agents on Base: x402 endpoint correctness scanner, EVM address hygiene and address-poisoning checks, Base receipt verification, and the public x402 Correctness Index. [Website](https://serverless-worker-red.vercel.app) [Github](https://github.com/bshelby88/raen-tool-worker)
 
 ---
 

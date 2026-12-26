@@ -25,6 +25,7 @@ It allows seamless machine-native transactions:
 ## 📁 Community Servers
 
 * Proxy402 - Monetize any link in seconds. [Website](https://proxy402.com) [Github](https://github.com/Fewsats/proxy402)
+* SwapRail - Non-custodial DEX swap aggregator for AI agents on 10 EVM chains; best-route quotes and unsigned swap transactions the user's own wallet signs, with an optional TxGuard pre-sign check. Free quotes; paid endpoints from 0.001 USDC via x402 on Base, plus a prepaid Credit Pass. [Website](https://swaprail.aiutino-sfida.workers.dev) [Github](https://github.com/idioma/swaprail) [Docs](https://swaprail.aiutino-sfida.workers.dev/docs)
 
 ---
 

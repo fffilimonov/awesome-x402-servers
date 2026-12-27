@@ -25,6 +25,7 @@ It allows seamless machine-native transactions:
 ## 📁 Community Servers
 
 * Proxy402 - Monetize any link in seconds. [Website](https://proxy402.com) [Github](https://github.com/Fewsats/proxy402)
+* 96Claw (TruthToll) - 18 live pay-per-call x402 v2 market data, DeFi/web security, SEO/brand/email intel & OpenAI-compatible multi-LLM endpoints ($0.003-$0.008 Base Mainnet USDC) + Streamable HTTP MCP (`com.96claw/truthtoll-mcp`). [Website](https://96claw.com) [Github](https://github.com/fuxuefei1015/96claw-mcp) [Discovery](https://96claw.com/.well-known/x402)
 
 ---
 

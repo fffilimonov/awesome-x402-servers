@@ -70,3 +70,4 @@ It allows seamless machine-native transactions:
 * [Reddit x402](https://www.reddit.com/r/x402)
 * [Discord - Coinbase Developer Platform](https://discord.gg/invite/cdp)
 * [GitHub - x402](https://github.com/coinbase/x402)
+- [Agent Data Edge](https://github.com/omerblau/x402-agent-data-edge) - 31 zero-proxy x402 Base USDC data, DeFi (token security, yields, TVL, DEX, gas, wallet intel), company intel, contact finder, SEO/tech-stack audits & lead enrichment APIs + 32-tool Streamable HTTP MCP server (`https://x402-agent-data-edge.omerblau.workers.dev/mcp`).

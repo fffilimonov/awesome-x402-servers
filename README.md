@@ -24,6 +24,7 @@ It allows seamless machine-native transactions:
 
 ## 📁 Community Servers
 
+* [Aero AcePilot](https://github.com/mvrksn-cmd/acepilot-mcp) - Read-only x402 data API for Aero Concentrated LP on Base: out-of-range watch, pulse and recenter simulations for LPs and AI agents. Non-custodial, data/analytics only, not investment advice. [Website](https://aeroacepilot.xyz)
 * Proxy402 - Monetize any link in seconds. [Website](https://proxy402.com) [Github](https://github.com/Fewsats/proxy402)
 
 ---

@@ -27,6 +27,7 @@ It allows seamless machine-native transactions:
 * Proxy402 - Monetize any link in seconds. [Website](https://proxy402.com) [Github](https://github.com/Fewsats/proxy402)
 
 ---
+- [StunList ChainData API](https://chain.stunlist.com) — Multi-chain x402 server for on-chain reads, live token & DEX intelligence, ENS resolution, and read-only JSON-RPC across Ethereum, Base, Arbitrum, Optimism, Polygon, and Solana ($0.0005-$0.002 USDC on Base or Solana; MCP + OpenAPI + /.well-known/x402).
 
 ## Dashboard
 
